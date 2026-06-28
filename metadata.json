@@ -1,0 +1,6 @@
+{
+  "name": "JOE CyberShield Academy",
+  "description": "An advanced interactive defensive security academy designed by Joseph Steven. Features real-time packet flow visualization, an ethical AI Advisor, full-stack student portals, and safe sandboxed simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
